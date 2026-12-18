@@ -7,9 +7,19 @@
   "scripts": {
     "test": "jest"
   },
+  "jest": {
+    "transform": {
+      "^.+\\.ts$": "@swc/jest"
+    },
+    "moduleNameMapper": {
+      "^(\\.{1,2}/.*)\\.js$": "$1"
+    }
+  },
   "author": "Fred Lunjevich",
   "license": "ISC",
   "devDependencies": {
+    "@swc/core": "^1.16.31",
+    "@swc/jest": "^0.2.39",
     "jest": "^30.4.2",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
