@@ -1,5 +1,5 @@
 import { describe, expect, it } from "@jest/globals";
-import "./arr-filter.js";
+import "./arr-prototype-filter.js";
 
 describe("Array.prototype.myFilter", () => {
   it("keeps matching values in order and leaves the input unchanged", () => {
